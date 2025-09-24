@@ -1,0 +1,139 @@
+.co-curricular {
+  padding: 100px 0;
+  background: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  color: #002C5F;
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+}
+
+.section-header p {
+  color: #666;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.activity-category {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.activity-category:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.category-header {
+  color: white;
+  padding: 30px 25px;
+  text-align: center;
+  position: relative;
+}
+
+.category-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.category-header h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.category-content {
+  padding: 25px;
+}
+
+.category-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-content li {
+  color: #555;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  position: relative;
+  padding-left: 25px;
+}
+
+.category-content li:last-child {
+  border-bottom: none;
+}
+
+.category-content li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #28A745;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .co-curricular {
+    padding: 60px 0;
+  }
+  
+  .section-header h2 {
+    font-size: 28px;
+  }
+  
+  .section-header p {
+    font-size: 16px;
+  }
+  
+  .activities-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .category-header {
+    padding: 25px 20px;
+  }
+  
+  .category-content {
+    padding: 20px;
+  }
+  
+  .category-icon {
+    font-size: 40px;
+  }
+  
+  .category-header h3 {
+    font-size: 22px;
+  }
+}

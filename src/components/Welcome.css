@@ -1,0 +1,258 @@
+.welcome {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.welcome-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.welcome-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Chairman Section Styles */
+.chairman-section {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 44, 95, 0.1);
+  overflow: hidden;
+}
+
+.chairman-image {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #002C5F, #004080);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chairman-image .image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.chairman-image .image-icon {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.chairman-image .image-placeholder p {
+  font-size: 16px;
+}
+
+.chairman-info {
+  padding: 30px;
+}
+
+.chairman-info h3 {
+  color: #002C5F;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.chairman-details h4 {
+  color: #002C5F;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.chairman-qualification {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  font-family: 'Open Sans', sans-serif;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.chairman-message {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-family: 'Open Sans', sans-serif;
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #F1C40F;
+}
+
+.image-placeholder {
+  width: 100%;
+  max-width: 500px;
+  height: 400px;
+  background: linear-gradient(135deg, #002C5F, #004080);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 44, 95, 0.2);
+}
+
+.image-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.image-placeholder p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.welcome-text h2 {
+  color: #002C5F;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.2;
+}
+
+.welcome-text .intro-paragraph {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.welcome-features {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 2rem;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1rem;
+  color: #333;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+  color: #F1C40F;
+}
+
+/* Welcome Links */
+.welcome-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 2rem;
+}
+
+.welcome-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #002C5F, #004080);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-family: 'Open Sans', sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 44, 95, 0.2);
+}
+
+.welcome-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 44, 95, 0.3);
+  background: linear-gradient(135deg, #004080, #002C5F);
+}
+
+@media (max-width: 768px) {
+  .welcome {
+    padding: 60px 0;
+  }
+  
+  .welcome-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .welcome-text h2 {
+    font-size: 2rem;
+  }
+  
+  .welcome-text .intro-paragraph {
+    font-size: 1rem;
+  }
+  
+  .welcome-links {
+    justify-content: center;
+  }
+  
+  .welcome-link {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  .image-placeholder {
+    height: 300px;
+  }
+  
+  .image-icon {
+    font-size: 60px;
+  }
+  
+  /* Mobile styles for chairman section */
+  .chairman-section {
+    max-width: 100%;
+  }
+  
+  .chairman-image {
+    height: 200px;
+  }
+  
+  .chairman-info {
+    padding: 20px;
+  }
+  
+  .chairman-info h3 {
+    font-size: 1.5rem;
+  }
+  
+  .chairman-details h4 {
+    font-size: 1.1rem;
+  }
+  
+  .chairman-message {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}

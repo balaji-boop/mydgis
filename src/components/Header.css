@@ -1,0 +1,250 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: white;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 44, 95, 0.1);
+}
+
+.top-contact-bar {
+  background: linear-gradient(135deg, #002C5F, #004080);
+  color: white;
+  padding: 4px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+  font-size: 11px;
+  font-family: 'Open Sans', sans-serif;
+  align-items: center;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: white;
+  white-space: nowrap;
+}
+
+.contact-info i {
+  color: #F1C40F;
+  font-size: 12px;
+}
+
+.quick-links {
+  display: flex;
+  gap: 15px;
+}
+
+.quick-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  font-family: 'Open Sans', sans-serif;
+  padding: 2px 5px;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.quick-links a:hover {
+  background: rgba(241, 196, 15, 0.2);
+  transform: translateY(-1px);
+}
+
+.main-header {
+  background: white;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-circle {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #002C5F, #004080);
+  border-radius: 50%;
+  box-shadow: 0 8px 25px rgba(0, 44, 95, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-circle::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(241, 196, 15, 0.1), rgba(241, 196, 15, 0.05));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.logo-circle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 44, 95, 0.4);
+}
+
+.logo-circle:hover::before {
+  opacity: 1;
+}
+
+.logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.school-name h1 {
+  color: #002C5F;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-family: 'Poppins', sans-serif;
+}
+
+.school-name .tagline {
+  color: #F1C40F;
+  margin: 3px 0 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  font-style: italic;
+}
+
+.school-name .subtitle {
+  color: #666;
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Open Sans', sans-serif;
+  padding: 12px 20px;
+  border-radius: 30px;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  position: relative;
+  font-size: 15px;
+  overflow: hidden;
+}
+
+.main-nav a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #002C5F, #004080);
+  transition: left 0.3s ease;
+  z-index: -1;
+}
+
+.main-nav a:hover {
+  color: white;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 44, 95, 0.3);
+}
+
+.main-nav a:hover::before {
+  left: 0;
+}
+
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #002C5F;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.main-nav a:hover::after {
+  width: 80%;
+}
+
+@media (max-width: 768px) {
+  .top-contact-bar {
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px 5%;
+  }
+  
+  .contact-info {
+    gap: 15px;
+  }
+  
+  .main-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 12px 5%;
+  }
+  
+  .main-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  
+  .school-name h1 {
+    font-size: 20px;
+  }
+  
+  .logo-circle {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+
+
+
+
+
+
+
